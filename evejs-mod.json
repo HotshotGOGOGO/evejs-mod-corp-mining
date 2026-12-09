@@ -1,0 +1,50 @@
+{
+  "author": {
+    "id": "au-mx4egpnw3n94",
+    "keyId": "4ca52951d2b9",
+    "name": "没名堂"
+  },
+  "category": "AI",
+  "changelog": "",
+  "conflicts": [
+    "corp-moon-direct",
+    "corp-site-mining"
+  ],
+  "delisted": false,
+  "description": "AI自动挖矿，需要通过另一个MOD，军团控制台来控制，玩家不在线也能继续工作。",
+  "displayName": "军团AI自动采矿",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining/releases/download/v1.0.0/corp-mining-1.0.0.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261130.2",
+    "261126.2"
+  ],
+  "featured": false,
+  "highlights": [
+    "**月矿**：精炼厂把月矿碎裂后自动派 40 艘霍克级去矿场开采，运输船回站直投军团机库，不签合同。",
+    "**矿点**：每 20 秒扫一次本星系的矿石异常站点，随机挑一个派队，站点采空自动换下一个点；运输船按压缩口径回站卸矿进军团机库。"
+  ],
+  "history": [],
+  "id": "corp-mining",
+  "publishedAt": "2026-12-09",
+  "readme": [
+    "AI自动挖矿，需要通过另一个MOD，军团控制台来控制，玩家不在线也能继续工作。"
+  ],
+  "repo": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining",
+  "requiresRestart": true,
+  "sha256": "48e5d89b8bf9ded321fa68fd1a06a15ca1e6a5c3537f618e067fad7b6d0295f8",
+  "sizeBytes": 127069,
+  "tags": [
+    "采矿",
+    "月矿",
+    "矿石异常",
+    "舰队",
+    "AI"
+  ],
+  "version": "1.0.0"
+}
