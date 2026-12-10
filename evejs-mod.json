@@ -5,7 +5,7 @@
     "name": "没名堂"
   },
   "category": "AI",
-  "changelog": "",
+  "changelog": "· 更新了新人物新军团无法识别问题，在网页界面上增加了重新识别军团按钮，应该可以解决问题。。。",
   "conflicts": [
     "corp-moon-direct",
     "corp-site-mining"
@@ -17,7 +17,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining/releases/download/v1.0.0/corp-mining-1.0.0.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining/releases/download/v1.0.1/corp-mining-1.0.1.zip"
     }
   ],
   "evejsVersions": [
@@ -31,14 +31,14 @@
   ],
   "history": [],
   "id": "corp-mining",
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-10",
   "readme": [
     "AI自动挖矿，需要通过另一个MOD，军团控制台来控制，玩家不在线也能继续工作。"
   ],
   "repo": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining",
   "requiresRestart": true,
-  "sha256": "48e5d89b8bf9ded321fa68fd1a06a15ca1e6a5c3537f618e067fad7b6d0295f8",
-  "sizeBytes": 127069,
+  "sha256": "2d2eda774bbb4c09d6a8c7af2bfd494e2ce0045954b4a560fa4e00ffa55d6b6d",
+  "sizeBytes": 127636,
   "tags": [
     "采矿",
     "月矿",
@@ -46,5 +46,5 @@
     "舰队",
     "AI"
   ],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
